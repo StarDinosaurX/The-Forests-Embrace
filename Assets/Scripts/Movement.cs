@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class player1 : MonoBehaviour
 {
-//    private const float iFrameLength = 0.25f;
+    private const float iFrameLength = 0.25f;
     private Rigidbody2D rb;
 
 /*    [Header("Health and iFrames")]
@@ -32,6 +32,7 @@ public class player1 : MonoBehaviour
     void Update()
     {
         horizontalMovement = 0;
+        verticalMovement = 0;
 
         if (Input.GetKey(up_move))
         {
