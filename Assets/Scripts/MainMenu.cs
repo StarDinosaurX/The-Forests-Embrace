@@ -9,7 +9,7 @@ public class MainMenu : MonoBehaviour
     }
     public void Settings()
     {
-        SceneManager.LoadSceneAsync("Settings");
+        SceneManager.LoadSceneAsync("Credits");
     }
     public void Exit()
     {
