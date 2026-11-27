@@ -23,7 +23,7 @@ public class Sign : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        if (instructionData == null /*|| (PauseController.IsGamePaused && !isDialogueActive)*/)
+        if (instructionData == null || (PauseController.isGamePaused && !isDialogueActive))
         {
             return;
         }
@@ -48,7 +48,7 @@ public class Sign : MonoBehaviour, IInteractable
 
         // Activate UI and prevent player from moving
         dialoguePanel.SetActive(true);
-        //        PauseController.SetPause(true);
+        PauseController.SetPause(true);
 
         // Type Line
         StartCoroutine(TypeLine());
@@ -111,6 +111,6 @@ public class Sign : MonoBehaviour, IInteractable
         dialogueText.SetText("");
         dialoguePanel.SetActive(false);
         // Allow player movement again
-//        PauseController.SetPause(false);
+        PauseController.SetPause(false);
     }
 }

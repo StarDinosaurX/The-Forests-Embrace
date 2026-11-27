@@ -39,6 +39,13 @@ public class player1 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // Check if game is paused
+        if(PauseController.isGamePaused)
+        {
+            // Stop Movement
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
         horizontalMovement = 0;
         verticalMovement = 0;
         float xPos = rb.position.x;
