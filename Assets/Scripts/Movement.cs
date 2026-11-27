@@ -44,6 +44,9 @@ public class player1 : MonoBehaviour
         {
             // Stop Movement
             rb.linearVelocity = Vector2.zero;
+            // Revert to appropriate idle animation
+            horizontalMovement = 0;
+            verticalMovement = 0;
             return;
         }
         horizontalMovement = 0;
