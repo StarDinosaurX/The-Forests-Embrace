@@ -32,7 +32,7 @@ TagManager:
   - 
   - 
   - 
-  - 
+  - Interactables
   - Trees
   - 
   - 
@@ -47,8 +47,14 @@ TagManager:
   - name: Trees
     uniqueID: 334669077
     locked: 0
+  - name: Interactables
+    uniqueID: 1316849629
+    locked: 0
   - name: Player
     uniqueID: 874994891
+    locked: 0
+  - name: Decor
+    uniqueID: 1717012027
     locked: 0
   m_RenderingLayers:
   - Default
