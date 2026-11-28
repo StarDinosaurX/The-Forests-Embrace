@@ -44,14 +44,17 @@ TagManager:
   - name: Background
     uniqueID: 1952014585
     locked: 0
-  - name: Trees
-    uniqueID: 334669077
+  - name: WalkInFront
+    uniqueID: 1784029405
     locked: 0
-  - name: Interactables
-    uniqueID: 1316849629
+  - name: Collision
+    uniqueID: 334669077
     locked: 0
   - name: Player
     uniqueID: 874994891
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 1316849629
     locked: 0
   - name: Decor
     uniqueID: 1717012027

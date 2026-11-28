@@ -42,11 +42,11 @@ public class player1 : MonoBehaviour
         // Check if game is paused
         if(PauseController.isGamePaused)
         {
-            // Stop Movement
-            rb.linearVelocity = Vector2.zero;
             // Revert to appropriate idle animation
             horizontalMovement = 0;
             verticalMovement = 0;
+            // Stop Movement
+            rb.linearVelocity = Vector2.zero;
             return;
         }
         horizontalMovement = 0;
