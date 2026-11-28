@@ -7,7 +7,7 @@ public class MainMenu : MonoBehaviour
     {
         SceneManager.LoadSceneAsync("Game");
     }
-    public void Settings()
+    public void Credits()
     {
         SceneManager.LoadSceneAsync("Credits");
     }
