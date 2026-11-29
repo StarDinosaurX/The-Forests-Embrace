@@ -5,19 +5,15 @@ public class player1 : MonoBehaviour
     private const float iFrameLength = 0.25f;
 
     private Rigidbody2D rb;
-    
+    private Animator animator;
+    private SpriteRenderer spriteRenderer;
+
     public Transform flashlight;
     private float flashlightXOffset;
     private float flashlightYOffset;
     private Vector2 movementDirection;
 
-/*    [Header("Health and iFrames")]
-    [SerializeField] private HealthBar healthBar;
-    private bool iFrames = false;
-    private double endTime = 0;
-    public Player1Health hp; */
-
-    [Header("KeyBinds")]
+    [Header("Keybinds")]
     private KeyCode left_move = KeyCode.A;
     private KeyCode right_move = KeyCode.D;
     private KeyCode up_move = KeyCode.W;
@@ -32,6 +28,8 @@ public class player1 : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
 
         // Flashlight offsets assuming facing down
         flashlightXOffset = rb.position.x - flashlight.position.x;
@@ -41,54 +39,74 @@ public class player1 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // Check if game is paused
+        if(PauseController.isGamePaused)
+        {
+            // Revert to appropriate idle animation
+            horizontalMovement = 0;
+            verticalMovement = 0;
+            // Stop Movement
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
         horizontalMovement = 0;
         verticalMovement = 0;
         float xPos = rb.position.x;
         float yPos = rb.position.y;
 
-        if (Input.GetKey(up_move))
+        // Move to the Top - extra cnodition so if already holding down, cannot switch to up
+        if (Input.GetKey(up_move) && verticalMovement == 0)
         {
+            spriteRenderer.flipX = false;
             verticalMovement = 1;
             flashlight.position = new Vector2(rb.position.x + flashlightXOffset, rb.position.y + flashlightYOffset);
         }
-        if (Input.GetKey(down_move))
+        // Move to the Bottom - implied not moving up already
+        else if (Input.GetKey(down_move))
         {
+            spriteRenderer.flipX = false;
             verticalMovement = -1;
             flashlight.position = new Vector2(rb.position.x - flashlightXOffset, rb.position.y - flashlightYOffset);
         }
-        if (Input.GetKey(left_move))
+        // Reset Vertical Movement if neither Top nor Bottom
+        else
         {
+            verticalMovement = 0;
+        }
+
+        // Move to the Left - extra condition so if already holding right, cannot switch to left
+        if (Input.GetKey(left_move) && horizontalMovement == 0)
+        {
+            spriteRenderer.flipX = true;
             horizontalMovement = -1;
             flashlight.position = new Vector2(rb.position.x - flashlightYOffset, rb.position.y + flashlightXOffset);
         }
-        if (Input.GetKey(right_move))
+        // Move to the Right - implied not moving left already
+        else if (Input.GetKey(right_move))
         {
+            spriteRenderer.flipX = false;
             horizontalMovement = 1;
             flashlight.position = new Vector2(rb.position.x + flashlightYOffset, rb.position.y - flashlightXOffset);
         }
+        // Reset Horizontal Movement if neither Left nor Right
+        else
+        {
+            horizontalMovement = 0;
+        }
+
+        // Apply velocities for movement
         rb.linearVelocity = new Vector2(horizontalMovement * moveSpeed, verticalMovement * moveSpeed);
         movementDirection = rb.linearVelocity.normalized;
-        if (movementDirection != Vector2.zero)
+
+            // Move flashlight to appropriate side of sprite
+            if (movementDirection != Vector2.zero)
         {
             float angle = Mathf.Atan2(movementDirection.y, movementDirection.x) * Mathf.Rad2Deg - 90;
             flashlight.rotation = Quaternion.Euler(0, 0, angle);
         }
-    }
-    
-/*    public void hit(int damage)
-    {
-        if (!iFrames)
-        {
-            hp.TakeDamage(damage);
-            rb.position += new Vector2(-2f, 0.5f);
-            healthBar.takeDamage(damage);
-            iFrames = true;
-            Invoke("iFramesOff", iFrameLength);
-        }
-    }
 
-    private void iFramesOff()
-    {
-        iFrames = false;
-    } */
+        // Change values for Animator as needed
+        animator.SetInteger("Vertical Direction", (int)(verticalMovement));
+        animator.SetInteger("Horizontal Direction", (int)(horizontalMovement));
+    }
 }
