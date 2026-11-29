@@ -10,13 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
-  m_Name: TutorialSign2
+  m_Name: Fake Sign 3
   m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
   instructions:
-  - Forest Due South
-  - (There's Something Strange Inscribed On The Sign)
-  - IT wan.t-s re.veng-ee-f-
-  autoProgressLines: 010100
-  autoProgressDelay: 1.5
+  - You search in vane. It is not this way.
+  autoProgressLines: 00
+  autoProgressDelay: 0.75
   typingSpeed: 0.05
   textSound: {fileID: 0}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fa14c221f18909448dc008cba984377, type: 3}
+  m_Name: SeeTeleporter0
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueInstruct
+  speakerName: Internal Thoughts
+  dialogue:
+  - wh-
+  - what is that...
+  - '*sigh*'
+  - they don't pay me enough for this...
+  autoProgressLines: 01010101
+  autoProgressDelay: 0.75
+  typingSpeed: 0.03
+  textSound: {fileID: 0}
