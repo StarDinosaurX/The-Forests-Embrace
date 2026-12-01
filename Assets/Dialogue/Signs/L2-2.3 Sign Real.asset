@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
+  m_Name: L2-2.3 Sign Real
+  m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
+  instructions:
+  - "O\u0335N\u0334E\u0336 \u0334W\u0336A\u0334Y\u0336 \u0336F\u0335O\u0337R\u0336W\u0334A\u0335R\u0338D\u0335"
+  - "O\u0335\u0302\u032CN\u0337\u030C\u0322E\u0336\u0308\u0330 \u0338\u0305\u031DW\u0337\u0344\u0327A\u0334\u0304\u031DY\u0338\u0350\u0329
+    \u0337\u0307\u0356F\u0334\u0312\u032FO\u0334\u0303\u034DR\u0337\u033D\u0330W\u0337\u0351\u0353A\u0337\u030F\u0325R\u0335\u034A\u0323D\u0335\u030F\u0359"
+  - "O\u0335\u0313\u0344\u0356N\u0337\u0346\u035D\u0354E\u0335\u0344\u031D \u0338\u0310\u035C\u0330W\u0338\u0307\u0340\u0317\u0353A\u0334\u0341\u0341\u0339Y\u0334\u035D\u0352\u0348
+    \u0337\u0311\u035D\u0329F\u0336\u034B\u0340\u032DO\u0335\u0302\u034DR\u0338\u0315\u0352\u0320W\u0338\u0342\u035D\u0318\u032CA\u0334\u0352\u030E\u031DR\u0336\u0303\u031B\u032FD\u0335\u030B\u0327\u032B"
+  autoProgressLines: 010101
+  autoProgressDelay: 0.75
+  typingSpeed: 0.03
+  textSound: {fileID: 0}

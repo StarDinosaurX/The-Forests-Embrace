@@ -9,13 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6fa14c221f18909448dc008cba984377, type: 3}
-  m_Name: Ending Line
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueInstruct
-  speakerName: Internal Thoughts
-  dialogue:
-  - Get yo stupid ahh outta here
+  m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
+  m_Name: L2-3.3 Sign Fake
+  m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
+  instructions:
+  - "y\u0338o\u0338u\u0336'\u0336v\u0335e\u0336 \u0334g\u0335r\u0335o\u0334w\u0338n\u0335
+    \u0335s\u0335o\u0337 \u0335o\u0337l\u0336d\u0336"
   autoProgressLines: 01
   autoProgressDelay: 0.75
-  typingSpeed: 0.07
+  typingSpeed: 0.05
   textSound: {fileID: 0}

@@ -31,6 +31,11 @@ public class player1 : MonoBehaviour
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
 
+        setupFlashlight();
+    }
+
+    public void setupFlashlight()
+    {
         // Flashlight offsets assuming facing down
         flashlightXOffset = rb.position.x - flashlight.position.x;
         flashlightYOffset = rb.position.y - flashlight.position.y;

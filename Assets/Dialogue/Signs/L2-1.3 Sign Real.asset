@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
+  m_Name: L2-1.3 Sign Real
+  m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
+  instructions:
+  - "W\u0334e\u0335 \u0334c\u0338a\u0336n\u0335'\u0337t\u0335 \u0336w\u0336a\u0338i\u0334t\u0337
+    \u0337a\u0336n\u0335y\u0336 \u0335l\u0337o\u0335n\u0335g\u0337e\u0334r\u0338"
+  - "Y\u0335o\u0336u\u0336r\u0335 \u0335f\u0336a\u0337t\u0335e\u0334 \u0337i\u0336s\u0338
+    \u0336s\u0338e\u0337a\u0337l\u0337e\u0336d\u0337"
+  - "M\u0336o\u0335v\u0334e\u0338 \u0335f\u0334o\u0334r\u0336w\u0336a\u0336r\u0336d\u0336"
+  autoProgressLines: 010101
+  autoProgressDelay: 0.75
+  typingSpeed: 0.03
+  textSound: {fileID: 0}

@@ -18,5 +18,5 @@ MonoBehaviour:
   - IT wan.t-s re.veng-ee-f-
   autoProgressLines: 010100
   autoProgressDelay: 0.75
-  typingSpeed: 0.05
+  typingSpeed: 0.03
   textSound: {fileID: 0}
