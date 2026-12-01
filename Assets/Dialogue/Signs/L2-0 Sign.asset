@@ -10,15 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
-  m_Name: Temp Sign
+  m_Name: L2-0 Sign
   m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
   instructions:
-  - Hi Teammate
-  - This is the furthest I made it so far lmao
-  - I will work on level design more tomorrow
-  - This was just proof of concept
-  - Teleporter leads back to start area
-  autoProgressLines: 0101010100
+  - Careful with your decisions,
+  - The signs written by the trees
+  - will illuminate the way
+  - look for when they talk in threes
+  autoProgressLines: 01010101
   autoProgressDelay: 0.75
-  typingSpeed: 0.05
+  typingSpeed: 0.03
   textSound: {fileID: 0}

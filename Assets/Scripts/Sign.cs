@@ -108,6 +108,7 @@ public class Sign : MonoBehaviour, IInteractable
         // Stop Typing & Erase Text
         StopAllCoroutines();
         isDialogueActive = false;
+        isTyping = false;
         dialogueText.SetText("");
         dialoguePanel.SetActive(false);
         // Allow player movement again

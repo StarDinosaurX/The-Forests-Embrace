@@ -17,5 +17,5 @@ MonoBehaviour:
     Step this way\u2026"
   autoProgressLines: 00
   autoProgressDelay: 0.75
-  typingSpeed: 0.05
+  typingSpeed: 0.03
   textSound: {fileID: 0}

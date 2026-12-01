@@ -30,8 +30,8 @@ public class InteractionDetector : MonoBehaviour
     // If something enters circle collider trigger
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Check if Internal Dialogue
-        if (collision.TryGetComponent(out InternalDialogue dialogueEvent) && dialogueEvent.canInteract())
+        // Check if Automatic Dialogue
+        if (collision.TryGetComponent(out EntityDialogue dialogueEvent) && dialogueEvent.canInteract())
         {
             // Interact with dialogue
             dialogueEvent.Interact();

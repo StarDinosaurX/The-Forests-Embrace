@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db7719f5aed572a40ba5f0466b467a9e, type: 3}
+  m_Name: L2-3.3 Sign Fake
+  m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
+  instructions:
+  - "y\u0338o\u0338u\u0336'\u0336v\u0335e\u0336 \u0334g\u0335r\u0335o\u0334w\u0338n\u0335
+    \u0335s\u0335o\u0337 \u0335o\u0337l\u0336d\u0336"
+  autoProgressLines: 01
+  autoProgressDelay: 0.75
+  typingSpeed: 0.05
+  textSound: {fileID: 0}
