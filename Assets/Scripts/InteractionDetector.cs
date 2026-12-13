@@ -24,6 +24,7 @@ public class InteractionDetector : MonoBehaviour
         {
             // If stored interactable exists (not null), then interact
             interactableInRange?.Interact();
+            interactionIcon.SetActive(false);
         }
     }
 

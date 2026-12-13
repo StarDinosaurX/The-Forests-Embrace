@@ -15,7 +15,7 @@ MonoBehaviour:
   instructions:
   - For the sins of humanity upon this Earth, we welcome you into our cold branches.
     Step further.
-  autoProgressLines: 00
+  autoProgressLines: 01
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

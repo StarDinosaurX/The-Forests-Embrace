@@ -36,22 +36,25 @@ public class player1 : MonoBehaviour
 
     public void setupFlashlight()
     {
-        // Flashlight offsets assuming facing down
-        flashlightXOffset = rb.position.x - flashlight.position.x;
-        flashlightYOffset = rb.position.y - flashlight.position.y;
+        // Flashlight offsets (relative to player location) assuming facing down
+        flashlightXOffset = flashlight.localPosition.x;
+        flashlightYOffset = flashlight.localPosition.y;
     }
 
     // Update is called once per frame
     void Update()
     {
         // Check if game is paused
-        if(PauseController.isGamePaused)
+        if (PauseController.isGamePaused)
         {
             // Revert to appropriate idle animation
             horizontalMovement = 0;
             verticalMovement = 0;
             // Stop Movement
             rb.linearVelocity = Vector2.zero;
+            // Change values for Animator as needed
+            animator.SetInteger("Vertical Direction", (int)(verticalMovement));
+            animator.SetInteger("Horizontal Direction", (int)(horizontalMovement));
             return;
         }
         horizontalMovement = 0;
@@ -64,14 +67,14 @@ public class player1 : MonoBehaviour
         {
             spriteRenderer.flipX = false;
             verticalMovement = 1;
-            flashlight.position = new Vector2(rb.position.x + flashlightXOffset, rb.position.y + flashlightYOffset);
+            flashlight.localPosition = new Vector2(-flashlightXOffset, flashlightYOffset);
         }
         // Move to the Bottom - implied not moving up already
         else if (Input.GetKey(down_move))
         {
             spriteRenderer.flipX = false;
             verticalMovement = -1;
-            flashlight.position = new Vector2(rb.position.x - flashlightXOffset, rb.position.y - flashlightYOffset);
+            flashlight.localPosition = new Vector2(flashlightXOffset, flashlightYOffset);
         }
         // Reset Vertical Movement if neither Top nor Bottom
         else
@@ -84,14 +87,14 @@ public class player1 : MonoBehaviour
         {
             spriteRenderer.flipX = true;
             horizontalMovement = -1;
-            flashlight.position = new Vector2(rb.position.x - flashlightYOffset, rb.position.y + flashlightXOffset);
+            flashlight.localPosition = new Vector2(-flashlightXOffset, flashlightYOffset);
         }
         // Move to the Right - implied not moving left already
         else if (Input.GetKey(right_move))
         {
             spriteRenderer.flipX = false;
             horizontalMovement = 1;
-            flashlight.position = new Vector2(rb.position.x + flashlightYOffset, rb.position.y - flashlightXOffset);
+            flashlight.localPosition = new Vector2(+flashlightXOffset, flashlightYOffset);
         }
         // Reset Horizontal Movement if neither Left nor Right
         else

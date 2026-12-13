@@ -15,7 +15,7 @@ MonoBehaviour:
   instructions:
   - Use WASD to walk forward...
   - Use E to interact
-  autoProgressLines: 0100
+  autoProgressLines: 0101
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

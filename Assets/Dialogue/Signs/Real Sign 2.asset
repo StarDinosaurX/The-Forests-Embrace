@@ -15,7 +15,7 @@ MonoBehaviour:
   instructions:
   - "We trees see the destruction you humans bring. One must pay for their crimes.
     Step this way\u2026"
-  autoProgressLines: 00
+  autoProgressLines: 01
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

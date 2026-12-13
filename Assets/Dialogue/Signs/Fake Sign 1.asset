@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
   instructions:
   - Fool, you are lost. It is not this way.
-  autoProgressLines: 00
+  autoProgressLines: 01
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

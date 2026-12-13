@@ -23,16 +23,18 @@ public class Sign : MonoBehaviour, IInteractable
 
     public void Interact()
     {
+        // If no dialogue data or game is paused (and not already in dialogue), do nothing
         if (instructionData == null || (PauseController.isGamePaused && !isDialogueActive))
         {
             return;
         }
-
+        // Allows skipping dialogue if already active (using interaction keybind)
         if (isDialogueActive)
         {
             // Display Next Line all at once
             NextLine();
         }
+        // Start dialogue if not already active
         else
         {
             // Start Dialogue

@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bf295c182cafda44898141045ceb8ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChangeSceneOnTimer
-  changeTime: 18
+  changeTime: 20
   sceneName: Game
 --- !u!4 &417570053
 Transform:
