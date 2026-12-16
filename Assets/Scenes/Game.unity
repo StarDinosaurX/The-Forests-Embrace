@@ -1671914,6 +1671914,137 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1584042961 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6540105793620551410, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
+  m_PrefabInstance: {fileID: 597018737426811431}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584042954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153d33f191ffff041b198342932761ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Movement
+--- !u!114 &1584042965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584042954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d9699ca239a4b4292187ee3d9e104e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SFXManager
+  player: {fileID: 1584042961}
+  audioSource: {fileID: 1584042966}
+  levelManager: {fileID: 2106496448}
+  level1footsteps:
+  - {fileID: 8300000, guid: a1ff1d7249dfd384da9ba2f76f4fc5ba, type: 3}
+  - {fileID: 8300000, guid: 0965d0bd01b943240a0a4cbdf30e7b0e, type: 3}
+  - {fileID: 8300000, guid: 7b8354d2763221947a22713575b9d128, type: 3}
+  level2footsteps:
+  - {fileID: 8300000, guid: a1ff1d7249dfd384da9ba2f76f4fc5ba, type: 3}
+  - {fileID: 8300000, guid: 9a57ab1c30b73d74c9e322c3bec6a301, type: 3}
+  - {fileID: 8300000, guid: 5d8d131d07c91d5498624abc36096384, type: 3}
+--- !u!82 &1584042966
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584042954}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 0.25
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1584064641
 GameObject:
   m_ObjectHideFlags: 0
@@ -2260744,6 +2260875,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7469518600555596751, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1584042960}
+    - targetCorrespondingSourceObject: {fileID: 7469518600555596751, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1584042965}
+    - targetCorrespondingSourceObject: {fileID: 7469518600555596751, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1584042966}
   m_SourcePrefab: {fileID: 100100000, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

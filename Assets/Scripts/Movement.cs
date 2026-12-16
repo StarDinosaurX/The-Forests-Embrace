@@ -8,6 +8,7 @@ public class player1 : MonoBehaviour
     private Animator animator;
     private SpriteRenderer spriteRenderer;
 
+    [Header("Flashlight")]
     public Transform flashlight;
     private float flashlightXOffset;
     private float flashlightYOffset;
@@ -23,6 +24,7 @@ public class player1 : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
     float horizontalMovement;
     float verticalMovement;
+    public bool isMoving = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -51,12 +53,15 @@ public class player1 : MonoBehaviour
             horizontalMovement = 0;
             verticalMovement = 0;
             // Stop Movement
+            isMoving = false;
             rb.linearVelocity = Vector2.zero;
             // Change values for Animator as needed
             animator.SetInteger("Vertical Direction", (int)(verticalMovement));
             animator.SetInteger("Horizontal Direction", (int)(horizontalMovement));
             return;
         }
+
+        // Reset movement values for this frame
         horizontalMovement = 0;
         verticalMovement = 0;
         float xPos = rb.position.x;
@@ -76,11 +81,6 @@ public class player1 : MonoBehaviour
             verticalMovement = -1;
             flashlight.localPosition = new Vector2(flashlightXOffset, flashlightYOffset);
         }
-        // Reset Vertical Movement if neither Top nor Bottom
-        else
-        {
-            verticalMovement = 0;
-        }
 
         // Move to the Left - extra condition so if already holding right, cannot switch to left
         if (Input.GetKey(left_move) && horizontalMovement == 0)
@@ -96,21 +96,21 @@ public class player1 : MonoBehaviour
             horizontalMovement = 1;
             flashlight.localPosition = new Vector2(+flashlightXOffset, flashlightYOffset);
         }
-        // Reset Horizontal Movement if neither Left nor Right
-        else
-        {
-            horizontalMovement = 0;
-        }
 
         // Apply velocities for movement
         rb.linearVelocity = new Vector2(horizontalMovement * moveSpeed, verticalMovement * moveSpeed);
         movementDirection = rb.linearVelocity.normalized;
 
-            // Move flashlight to appropriate side of sprite
-            if (movementDirection != Vector2.zero)
+        // Check if player is moving
+        if (movementDirection != Vector2.zero)
         {
+            isMoving = true;
+            // Move flashlight to appropriate side of sprite
             float angle = Mathf.Atan2(movementDirection.y, movementDirection.x) * Mathf.Rad2Deg - 90;
             flashlight.rotation = Quaternion.Euler(0, 0, angle);
+        }
+        else {
+            isMoving = false;
         }
 
         // Change values for Animator as needed
