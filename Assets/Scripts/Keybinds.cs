@@ -9,6 +9,6 @@ public static class Keybinds
     public static KeyCode down_move = KeyCode.S;
 
     [Header("Pause Menu")]
-    public static KeyCode pauseKey = KeyCode.Escape;
+    public static KeyCode pauseKey = KeyCode.P;
     public static KeyCode menuKey = KeyCode.M;
 }
