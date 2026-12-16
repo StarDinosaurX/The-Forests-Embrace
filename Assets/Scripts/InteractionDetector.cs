@@ -19,8 +19,8 @@ public class InteractionDetector : MonoBehaviour
     // Interact with stored interactable
     void Update()
     {
-        // Check if interact keybind pressed
-        if (Input.GetKeyDown(interactKey))
+        // Check if interact keybind pressed, if an interactable is stored, and if the interactable can still be interacted with
+        if (Input.GetKeyDown(interactKey) && interactableInRange != null && interactableInRange.canInteract())
         {
             // If stored interactable exists (not null), then interact
             interactableInRange?.Interact();
@@ -34,7 +34,7 @@ public class InteractionDetector : MonoBehaviour
         // Check if Automatic Dialogue
         if (collision.TryGetComponent(out EntityDialogue dialogueEvent) && dialogueEvent.canInteract())
         {
-            // Store the interactable
+            // Store the interactable (for skipping dialogue if needed)
             interactableInRange = dialogueEvent;
             // Interact with dialogue
             dialogueEvent.Interact();

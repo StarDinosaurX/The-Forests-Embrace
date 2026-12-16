@@ -1,6 +1,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class EntityDialogue : MonoBehaviour, IInteractable
 {
@@ -19,12 +20,16 @@ public class EntityDialogue : MonoBehaviour, IInteractable
     // Typing/Dialogue Status
     private bool isTyping, isDialogueActive = false;
 
-    // Bool to keep track of whether interacted yet or not
+    // Audio
+    public AudioSource audioSource;
+    public AudioClip typingSound;
+
+    // Bool to keep track of whether a full interaction has happened yet or not
     private bool interactable = true;
 
     public bool canInteract()
     {
-        return !isDialogueActive && interactable;
+        return interactable;
     }
 
     public void Interact()
@@ -67,6 +72,10 @@ public class EntityDialogue : MonoBehaviour, IInteractable
 
     void NextLine()
     {
+        // Stop typing sound
+        audioSource.Stop();
+
+        // Check if currently typing, if so, finish typing the current line
         if (isTyping)
         {
             StopAllCoroutines();
@@ -80,7 +89,7 @@ public class EntityDialogue : MonoBehaviour, IInteractable
             // Type next line
             StartCoroutine(TypeLine());
         }
-        // No lines left to show
+        // If no lines left to show
         else
         {
             // End Dialogue
@@ -94,6 +103,9 @@ public class EntityDialogue : MonoBehaviour, IInteractable
         isTyping = true;
         dialogueText.SetText("");
 
+        // Play typing sound
+        audioSource.Play();
+
         // One-by-one add each letter to the text
         foreach (char letter in dialogueData.dialogue[dialogueIndex])
         {
@@ -104,6 +116,8 @@ public class EntityDialogue : MonoBehaviour, IInteractable
 
         // Mark line as complete
         isTyping = false;
+        // Stop typing sound
+        audioSource.Stop();
 
         // If auto-progressing, apply delay before allowing next line to start
         if (dialogueData.autoProgressLines.Length > dialogueIndex && dialogueData.autoProgressLines[dialogueIndex])
@@ -114,7 +128,7 @@ public class EntityDialogue : MonoBehaviour, IInteractable
         }
     }
 
-    public void EndDialogue()
+    public virtual void EndDialogue()
     {
         // Stop Typing & Erase Text
         StopAllCoroutines();
@@ -123,8 +137,13 @@ public class EntityDialogue : MonoBehaviour, IInteractable
         dialogueLabel.SetActive(false);
         dialogueText.SetText("");
         dialoguePanel.SetActive(false);
+
+        // Stop typing sound
+        audioSource.Stop();
+
         // Don't allow interaction again
         interactable = false;
+        
         // Allow player movement again
         PauseController.SetPause(false);
     }
