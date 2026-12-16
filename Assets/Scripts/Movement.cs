@@ -83,34 +83,30 @@ public class player1 : MonoBehaviour
         float xPos = rb.position.x;
         float yPos = rb.position.y;
 
-        // Move to the Top - extra cnodition so if already holding down, cannot switch to up
-        if (Input.GetKey(up_move) && verticalMovement == 0)
-        {
-            spriteRenderer.flipX = false;
-            verticalMovement = 1;
-            flashlight.localPosition = new Vector2(-flashlightXOffset, flashlightYOffset);
-        }
-        // Move to the Bottom - implied not moving up already
-        else if (Input.GetKey(down_move))
-        {
-            spriteRenderer.flipX = false;
-            verticalMovement = -1;
-            flashlight.localPosition = new Vector2(flashlightXOffset, flashlightYOffset);
-        }
-
         // Move to the Left - extra condition so if already holding right, cannot switch to left
         if (Input.GetKey(left_move) && horizontalMovement == 0)
         {
-            spriteRenderer.flipX = true;
             horizontalMovement = -1;
             flashlight.localPosition = new Vector2(-flashlightXOffset, flashlightYOffset);
         }
         // Move to the Right - implied not moving left already
         else if (Input.GetKey(right_move))
         {
-            spriteRenderer.flipX = false;
             horizontalMovement = 1;
             flashlight.localPosition = new Vector2(+flashlightXOffset, flashlightYOffset);
+        }
+
+        // Move to the Top - extra condition so if already holding down, cannot switch to up
+        if (Input.GetKey(up_move) && verticalMovement == 0)
+        {
+            verticalMovement = 1;
+            flashlight.localPosition = new Vector2(-flashlightXOffset, flashlightYOffset);
+        }
+        // Move to the Bottom - implied not moving up already
+        else if (Input.GetKey(down_move))
+        {
+            verticalMovement = -1;
+            flashlight.localPosition = new Vector2(flashlightXOffset, flashlightYOffset);
         }
 
         // Apply velocities for movement

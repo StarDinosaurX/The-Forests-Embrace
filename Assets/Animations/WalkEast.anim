@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: IdleFaceSideways
+  m_Name: WalkEast
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -21,7 +21,15 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 21300000, guid: 2c86e673d4532994f8d8b33794bfb4ca, type: 3}
+      value: {fileID: 21300000, guid: 952c1d875113b9f428321b224cbcfd60, type: 3}
+    - time: 0.16666667
+      value: {fileID: 21300000, guid: 215f13b17031c4c46a96b9b7a2ac7bee, type: 3}
+    - time: 0.33333334
+      value: {fileID: 21300000, guid: 9643fa519b3e6ee4aa60335e7d014cd4, type: 3}
+    - time: 0.5
+      value: {fileID: 21300000, guid: df575309395790146abf5cd845706fa8, type: 3}
+    - time: 0.6666667
+      value: {fileID: 21300000, guid: 952c1d875113b9f428321b224cbcfd60, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -44,13 +52,17 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 2c86e673d4532994f8d8b33794bfb4ca, type: 3}
+    - {fileID: 21300000, guid: 952c1d875113b9f428321b224cbcfd60, type: 3}
+    - {fileID: 21300000, guid: 215f13b17031c4c46a96b9b7a2ac7bee, type: 3}
+    - {fileID: 21300000, guid: 9643fa519b3e6ee4aa60335e7d014cd4, type: 3}
+    - {fileID: 21300000, guid: df575309395790146abf5cd845706fa8, type: 3}
+    - {fileID: 21300000, guid: 952c1d875113b9f428321b224cbcfd60, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.016666668
+    m_StopTime: 0.68333334
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

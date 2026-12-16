@@ -2265133,7 +2265133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4589304211388775105, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
       propertyPath: m_ApplyToSortingLayers.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4589304211388775105, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
       propertyPath: 'm_ApplyToSortingLayers.Array.data[0]'
@@ -2265149,7 +2265149,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4589304211388775105, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
       propertyPath: 'm_ApplyToSortingLayers.Array.data[3]'
-      value: 1952014585
+      value: 1784029405
       objectReference: {fileID: 0}
     - target: {fileID: 5550705300005992571, guid: 10720c69fc603884a9516b9b15f5bb00, type: 3}
       propertyPath: m_LocalScale.x
