@@ -15,9 +15,8 @@ MonoBehaviour:
   speakerName: Internal Thoughts
   dialogue:
   - "The hell is up with this forest\u2026"
-  - My flashlight stopped working?
-  - I guess I'll do without...
-  autoProgressLines: 010101
+  - and why does it feel so familiar?
+  autoProgressLines: 0101
   autoProgressDelay: 0.75
   typingSpeed: 0.07
   textSound: {fileID: 0}
