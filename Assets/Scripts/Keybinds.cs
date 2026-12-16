@@ -10,4 +10,5 @@ public static class Keybinds
 
     [Header("Pause Menu")]
     public static KeyCode pauseKey = KeyCode.Escape;
+    public static KeyCode menuKey = KeyCode.M;
 }

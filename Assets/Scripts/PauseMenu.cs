@@ -9,8 +9,8 @@ public class PauseMenu : MonoBehaviour
     // UI reference
     public GameObject pauseMenu;
 
-    // Pause Button reference
-    private KeyCode pauseButton = Keybinds.pauseKey;
+    // Keybind reference
+    private KeyCode pauseKey = Keybinds.pauseKey;
 
     // Audio
     public AudioSource audioSource;
@@ -22,13 +22,13 @@ public class PauseMenu : MonoBehaviour
         audioSource.clip = clickSFX;
 
         // Set pause button to keybind
-        pauseButton = Keybinds.pauseKey;
+        pauseKey = Keybinds.pauseKey;
     }
 
     private void Update()
     {
         // Check if pause button is pressed
-        if (Input.GetKeyDown(pauseButton))
+        if (Input.GetKeyDown(pauseKey))
         {
             // If game is paused, resume game
             if (PauseController.isGamePaused)
@@ -40,6 +40,13 @@ public class PauseMenu : MonoBehaviour
             {
                 PauseGame();
             }
+        }
+
+        // Check if menu button is pressed while game is paused
+        if (Input.GetKeyDown(Keybinds.menuKey) && PauseController.isGamePaused)
+        {
+            // Go back to main menu
+            MainMenu();
         }
     }
 
