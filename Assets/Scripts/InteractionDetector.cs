@@ -34,6 +34,8 @@ public class InteractionDetector : MonoBehaviour
         // Check if Automatic Dialogue
         if (collision.TryGetComponent(out EntityDialogue dialogueEvent) && dialogueEvent.canInteract())
         {
+            // Store the interactable
+            interactableInRange = dialogueEvent;
             // Interact with dialogue
             dialogueEvent.Interact();
         }

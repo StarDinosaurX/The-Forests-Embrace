@@ -29,16 +29,12 @@ public class EntityDialogue : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        // Show name text
-        dialogueLabel.SetActive(true);
-        nameText.SetText(dialogueData.speakerName);
-
-        // Dialogue Logic
+        // If no dialogue data or game is paused (and not already in dialogue), do nothing
         if (dialogueData == null || (PauseController.isGamePaused && !isDialogueActive))
         {
             return;
         }
-
+        // Allows skipping dialogue if already active (using interaction keybind)
         if (isDialogueActive)
         {
             // Display Next Line all at once
@@ -46,6 +42,10 @@ public class EntityDialogue : MonoBehaviour, IInteractable
         }
         else
         {
+            // Show name text
+            dialogueLabel.SetActive(true);
+            nameText.SetText(dialogueData.speakerName);
+
             // Start Dialogue
             StartDialogue();
         }
