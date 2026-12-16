@@ -2,15 +2,8 @@ using UnityEngine;
 
 public class player1 : MonoBehaviour
 {
-    private const float iFrameLength = 0.25f;
-
     private Rigidbody2D rb;
     private Animator animator;
-    private SpriteRenderer spriteRenderer;
-
-    [Header("Pause Menu")]
-    public GameObject PauseMenu;
-    private KeyCode pauseKey = KeyCode.Escape;
 
     [Header("Flashlight")]
     public Transform flashlight;
@@ -19,10 +12,10 @@ public class player1 : MonoBehaviour
     private Vector2 movementDirection;
 
     [Header("Keybinds")]
-    private KeyCode left_move = KeyCode.A;
-    private KeyCode right_move = KeyCode.D;
-    private KeyCode up_move = KeyCode.W;
-    private KeyCode down_move = KeyCode.S;
+    private static KeyCode left_move = Keybinds.left_move;
+    private static KeyCode right_move = Keybinds.right_move;
+    private static KeyCode up_move = Keybinds.up_move;
+    private static KeyCode down_move = Keybinds.down_move;
 
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 5f;
@@ -35,7 +28,6 @@ public class player1 : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
 
         setupFlashlight();
     }
@@ -45,12 +37,6 @@ public class player1 : MonoBehaviour
         // Flashlight offsets (relative to player location) assuming facing down
         flashlightXOffset = flashlight.localPosition.x;
         flashlightYOffset = flashlight.localPosition.y;
-    }
-
-    public void PauseGame()
-    {
-        PauseController.SetPause(true);
-        PauseMenu.SetActive(true);
     }
 
     // Update is called once per frame
@@ -69,12 +55,6 @@ public class player1 : MonoBehaviour
             animator.SetInteger("Vertical Direction", (int)(verticalMovement));
             animator.SetInteger("Horizontal Direction", (int)(horizontalMovement));
             return;
-        }
-
-        // Pause Game if Escape is pressed
-        if (Input.GetKey(pauseKey))
-        {
-            PauseGame();
         }
 
         // Reset movement values for this frame
