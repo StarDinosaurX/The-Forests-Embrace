@@ -8,6 +8,10 @@ public class player1 : MonoBehaviour
     private Animator animator;
     private SpriteRenderer spriteRenderer;
 
+    [Header("Pause Menu")]
+    public GameObject PauseMenu;
+    private KeyCode pauseKey = KeyCode.Escape;
+
     [Header("Flashlight")]
     public Transform flashlight;
     private float flashlightXOffset;
@@ -43,6 +47,12 @@ public class player1 : MonoBehaviour
         flashlightYOffset = flashlight.localPosition.y;
     }
 
+    public void PauseGame()
+    {
+        PauseController.SetPause(true);
+        PauseMenu.SetActive(true);
+    }
+
     // Update is called once per frame
     void Update()
     {
@@ -59,6 +69,12 @@ public class player1 : MonoBehaviour
             animator.SetInteger("Vertical Direction", (int)(verticalMovement));
             animator.SetInteger("Horizontal Direction", (int)(horizontalMovement));
             return;
+        }
+
+        // Pause Game if Escape is pressed
+        if (Input.GetKey(pauseKey))
+        {
+            PauseGame();
         }
 
         // Reset movement values for this frame
