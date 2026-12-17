@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Fake Sign 3
   m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
   instructions:
-  - You search in vane. It is not this way.
-  autoProgressLines: 00
+  - You search in vain. It is not this way.
+  autoProgressLines: 01
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

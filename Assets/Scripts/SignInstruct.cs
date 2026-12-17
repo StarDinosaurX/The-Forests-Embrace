@@ -8,5 +8,4 @@ public class SignInstruct : ScriptableObject
     public bool[] autoProgressLines;
     public float autoProgressDelay;
     public float typingSpeed = 0.05f;
-    public AudioClip textSound;
 }

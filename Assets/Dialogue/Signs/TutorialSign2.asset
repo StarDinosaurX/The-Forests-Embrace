@@ -16,7 +16,7 @@ MonoBehaviour:
   - Forest Due South...
   - (There's Something Strange Inscribed)
   - IT wan.t-s re.veng-ee-f-
-  autoProgressLines: 010100
+  autoProgressLines: 010101
   autoProgressDelay: 0.75
   typingSpeed: 0.03
   textSound: {fileID: 0}

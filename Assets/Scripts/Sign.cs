@@ -16,23 +16,26 @@ public class Sign : MonoBehaviour, IInteractable
     // Typing/Dialogue Status
     private bool isTyping, isDialogueActive = false;
 
-    public bool canInteract()
-    {
-        return !isDialogueActive;
-    }
+    // Audio
+    public AudioSource audioSource;
+    public AudioClip typingSound;
+
+    public bool canInteract() { return true; }
 
     public void Interact()
     {
+        // If no dialogue data or game is paused (and not already in dialogue), do nothing
         if (instructionData == null || (PauseController.isGamePaused && !isDialogueActive))
         {
             return;
         }
-
+        // Allows skipping dialogue if already active (using interaction keybind)
         if (isDialogueActive)
         {
             // Display Next Line all at once
             NextLine();
         }
+        // Start dialogue if not already active
         else
         {
             // Start Dialogue
@@ -56,6 +59,9 @@ public class Sign : MonoBehaviour, IInteractable
 
     void NextLine()
     {
+        // Stop typing sound
+        audioSource.Stop();
+
         if (isTyping)
         {
             StopAllCoroutines();
@@ -83,8 +89,11 @@ public class Sign : MonoBehaviour, IInteractable
         isTyping = true;
         dialogueText.SetText("");
 
+        // Play typing sound
+        audioSource.Play();
+
         // One-by-one add each letter to the text
-        foreach(char letter in instructionData.instructions[dialogueIndex])
+        foreach (char letter in instructionData.instructions[dialogueIndex])
         {
             dialogueText.text += letter;
             // Slow down for visual effect
@@ -93,9 +102,11 @@ public class Sign : MonoBehaviour, IInteractable
 
         // Mark line as complete
         isTyping=false;
+        // Stop typing sound
+        audioSource.Stop();
 
         // If auto-progressing, apply delay before allowing next line to start
-        if(instructionData.autoProgressLines.Length > dialogueIndex && instructionData.autoProgressLines[dialogueIndex])
+        if (instructionData.autoProgressLines.Length > dialogueIndex && instructionData.autoProgressLines[dialogueIndex])
         {
             yield return new WaitForSeconds(instructionData.autoProgressDelay);
             // Display Next Line
@@ -111,6 +122,10 @@ public class Sign : MonoBehaviour, IInteractable
         isTyping = false;
         dialogueText.SetText("");
         dialoguePanel.SetActive(false);
+
+        // Stop typing sound
+        audioSource.Stop();
+
         // Allow player movement again
         PauseController.SetPause(false);
     }

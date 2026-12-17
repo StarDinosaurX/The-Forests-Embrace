@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignInstruct
   instructions:
   - Use WASD to walk forward...
-  - Use E to interact
-  autoProgressLines: 0100
+  - Use E to interact...
+  - Use P to pause/resume the game
+  autoProgressLines: 010101
   autoProgressDelay: 0.75
   typingSpeed: 0.03
-  textSound: {fileID: 0}

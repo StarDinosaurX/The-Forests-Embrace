@@ -18,7 +18,7 @@ MonoBehaviour:
     \u0335 \u0334"
   - "o\u0337t\u0336h\u0338e\u0335r\u0337s\u0335 \u0338w\u0334i\u0337l\u0334l\u0337
     \u0338f\u0337o\u0338l\u0336l\u0338o\u0335w\u0337"
-  autoProgressLines: 01
+  autoProgressLines: 010101
   autoProgressDelay: 0.75
   typingSpeed: 0.05
   textSound: {fileID: 0}
