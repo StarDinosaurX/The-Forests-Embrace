@@ -704310,6 +704310,7 @@ MonoBehaviour:
   audioSource: {fileID: 660264377}
   typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
   cutscene: EndingCutscene
+  closeButton: {fileID: 1346071549}
 --- !u!82 &660264377
 AudioSource:
   m_ObjectHideFlags: 0

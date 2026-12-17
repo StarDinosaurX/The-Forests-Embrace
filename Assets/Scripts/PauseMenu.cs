@@ -82,6 +82,9 @@ public class PauseMenu : MonoBehaviour
         // Unpause game
         PauseController.SetPause(false);
 
+        // Reset level number to 1
+        LevelManager.Instance.currentLevel = 1;
+
         // Load Main Menu scene
         SceneManager.LoadSceneAsync("MainMenu");
     }
