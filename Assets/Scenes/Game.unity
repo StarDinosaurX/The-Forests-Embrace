@@ -4268,8 +4268,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 4e4bd254eaaa9514b95a9b1070fae1c2, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 4251990}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &4251988
 SpriteRenderer:
   serializedVersion: 2
@@ -92082,8 +92082,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f53eee63ed5bfa84f95a85df50c70fa8, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 88077402}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &88077401
 SpriteRenderer:
   serializedVersion: 2
@@ -103240,8 +103240,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 5ec9ce385e2aefa42a150934b1edfaab, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 97673051}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &97673050
 SpriteRenderer:
   serializedVersion: 2
@@ -105652,8 +105652,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 036fb1d470258624fa97bc392f107d37, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 100009147}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &100009146
 SpriteRenderer:
   serializedVersion: 2
@@ -133505,8 +133505,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 5ec9ce385e2aefa42a150934b1edfaab, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 126083676}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &126083675
 SpriteRenderer:
   serializedVersion: 2
@@ -173821,8 +173821,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f258e760db2503d4e8742cb43135011c, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 164113574}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &164113572
 SpriteRenderer:
   serializedVersion: 2
@@ -211032,8 +211032,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 036fb1d470258624fa97bc392f107d37, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 200284816}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &200284815
 SpriteRenderer:
   serializedVersion: 2
@@ -230818,8 +230818,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: a4166b1ca9a203743a97090e5c115799, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 219860788}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &219860787
 SpriteRenderer:
   serializedVersion: 2
@@ -259723,8 +259723,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 870a630934e2ee94d8199b1001f16b41, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 246879359}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &246879358
 SpriteRenderer:
   serializedVersion: 2
@@ -314633,8 +314633,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 4c6f92820317988469d490c68a6ac792, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 302003024}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &302003023
 SpriteRenderer:
   serializedVersion: 2
@@ -393784,8 +393784,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f53eee63ed5bfa84f95a85df50c70fa8, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 378122755}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &378122754
 SpriteRenderer:
   serializedVersion: 2
@@ -704307,8 +704307,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 660264377}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
   cutscene: EndingCutscene
   closeButton: {fileID: 1346071549}
 --- !u!82 &660264377
@@ -723871,8 +723871,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 679349922}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &679349921
 SpriteRenderer:
   serializedVersion: 2
@@ -831596,8 +831596,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 8747025ba3bd5dd41a8a677b18f914d3, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 781018078}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &781018077
 SpriteRenderer:
   serializedVersion: 2
@@ -856267,8 +856267,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: a14e333267d692946aab5ab71bd62e3e, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 806236957}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &806236956
 SpriteRenderer:
   serializedVersion: 2
@@ -975625,8 +975625,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 3f386e7ab325bdc47b79a12d8ae3a6be, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 920223378}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &920223377
 SpriteRenderer:
   serializedVersion: 2
@@ -985491,8 +985491,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 4fee0b6af2c065e4982fc63dadd194db, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 928575115}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &928575114
 SpriteRenderer:
   serializedVersion: 2
@@ -1011416,8 +1011416,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 953775379}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &953775378
 SpriteRenderer:
   serializedVersion: 2
@@ -1022815,8 +1022815,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 963899097}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &963899095
 SpriteRenderer:
   serializedVersion: 2
@@ -1142496,8 +1142496,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 5a312782a89760348b9891553b7d54c4, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1078633950}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1078633949
 SpriteRenderer:
   serializedVersion: 2
@@ -1143621,8 +1143621,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: ae795679b35ba7c4e8a540c7b56ba937, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1079260794}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1079260793
 SpriteRenderer:
   serializedVersion: 2
@@ -1197101,8 +1197101,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 2797fd91ddc26934db3912703afcda50, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1133294995}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1133294994
 SpriteRenderer:
   serializedVersion: 2
@@ -1342625,8 +1342625,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 870a630934e2ee94d8199b1001f16b41, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1274763720}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1274763719
 SpriteRenderer:
   serializedVersion: 2
@@ -1344166,8 +1344166,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: c6b899d8ad4cf2c4aac440f0f4b83986, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1275548307}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1275548306
 SpriteRenderer:
   serializedVersion: 2
@@ -1417866,8 +1417866,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f53eee63ed5bfa84f95a85df50c70fa8, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1343147023}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1343147022
 SpriteRenderer:
   serializedVersion: 2
@@ -1535076,8 +1535076,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: d386fe62543a6e34ebac3a792b76cb69, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1450902490}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1450902488
 SpriteRenderer:
   serializedVersion: 2
@@ -1569169,8 +1569169,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: b07fcab1c525e0d498f4d7429a1b286d, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1482562271}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1482562269
 SpriteRenderer:
   serializedVersion: 2
@@ -1669036,8 +1669036,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f53eee63ed5bfa84f95a85df50c70fa8, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1578043480}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1578043479
 SpriteRenderer:
   serializedVersion: 2
@@ -1744134,8 +1744134,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f258e760db2503d4e8742cb43135011c, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1649706293}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1649706291
 SpriteRenderer:
   serializedVersion: 2
@@ -1810921,8 +1810921,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 9690948c98266e742b43e749f0d2a386, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1713167598}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1713167597
 SpriteRenderer:
   serializedVersion: 2
@@ -1814370,8 +1814370,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1715213739}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1715213738
 SpriteRenderer:
   serializedVersion: 2
@@ -1815950,8 +1815950,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 0bbada16b7d993646a7229031f3e4440, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1716276320}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1716276319
 SpriteRenderer:
   serializedVersion: 2
@@ -1826193,8 +1826193,8 @@ MonoBehaviour:
   dialogueText: {fileID: 1823278363}
   dialogueLabel: {fileID: 1092710038}
   nameText: {fileID: 1092710040}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1726799749}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1726799748
 SpriteRenderer:
   serializedVersion: 2
@@ -1921866,8 +1921866,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 4be695bfaa8a8994d9d4ec6e664e7d6b, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1821385582}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1821385581
 SpriteRenderer:
   serializedVersion: 2
@@ -1966536,8 +1966536,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 870a630934e2ee94d8199b1001f16b41, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1865506940}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1865506939
 SpriteRenderer:
   serializedVersion: 2
@@ -2013235,8 +2013235,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 2080fe39a3d6b1641920e40fc55b5844, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1911211428}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1911211427
 SpriteRenderer:
   serializedVersion: 2
@@ -2081045,8 +2081045,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 5ec9ce385e2aefa42a150934b1edfaab, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 1973652663}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &1973652662
 SpriteRenderer:
   serializedVersion: 2
@@ -2196670,8 +2196670,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: 6622d79e544df374893260bd50a93a25, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 2082999205}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!82 &2082999205
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2242093,8 +2242093,8 @@ MonoBehaviour:
   instructionData: {fileID: 11400000, guid: f53eee63ed5bfa84f95a85df50c70fa8, type: 2}
   dialoguePanel: {fileID: 934434204}
   dialogueText: {fileID: 1823278363}
-  audioSource: {fileID: 0}
-  typingSound: {fileID: 0}
+  audioSource: {fileID: 2123696940}
+  typingSound: {fileID: 8300000, guid: 2d63d2661cbe5114e9ed45b1b81690ff, type: 3}
 --- !u!212 &2123696939
 SpriteRenderer:
   serializedVersion: 2
