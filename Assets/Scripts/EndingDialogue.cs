@@ -11,10 +11,13 @@ public class EndingDialogue : EntityDialogue
     // Close button (to hide)
     public GameObject closeButton;
 
-    private void Start()
+    public override void Interact()
     {
         // Hide close button (temp fix for bug where player can skip dialogue and cutscene)
         closeButton.SetActive(false);
+
+        // Call base interact method
+        base.Interact();
     }
 
     public override void EndDialogue()
@@ -23,5 +26,8 @@ public class EndingDialogue : EntityDialogue
 
         // Load Ending Cutscene
         SceneManager.LoadScene(cutscene);
+
+        // Reset close button for future use -- I dont even know if this is necessary but it seems like a good idea
+        closeButton.SetActive(true);
     }
 }
