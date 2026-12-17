@@ -32,7 +32,7 @@ public class EntityDialogue : MonoBehaviour, IInteractable
         return interactable;
     }
 
-    public void Interact()
+    public virtual void Interact()
     {
         // If no dialogue data or game is paused (and not already in dialogue), do nothing
         if (dialogueData == null || (PauseController.isGamePaused && !isDialogueActive))
